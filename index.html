@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPORT - Dunia Olahraga</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: #087c46;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #064d30;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ), url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #087c46;
+        }
+
+        .olahraga {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px #ccc;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #087c46;
+            margin: 15px;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+            line-height: 1.5;
+        }
+
+        .manfaat {
+            background: #e0f2e9;
+            padding: 30px;
+            border-radius: 10px;
+            line-height: 2;
+        }
+
+        footer {
+            background: #064d30;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>WELCOME TO WEBSITE GILANG SPORT</h1>
+        <p>Sehat, Kuat, dan Berprestasi</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#olahraga">Olahraga</a>
+        <a href="#manfaat">Manfaat</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <div>
+            <h2>SELAMAT DATANG DI DUNIA SPORT</h2>
+            <p>Mari hidup sehat dengan berolahraga setiap hari dan teratur agar kita lebih sehat dan kuat </p>
+        </div>
+    </section>
+
+    <section class="container" id="olahraga">
+        <h2>Jenis-Jenis Olahraga</h2>
+
+        <div class="olahraga">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600">
+                <h3>Sepak Bola</h3>
+                <p>Olahraga beregu yang dimainkan oleh dua tim
+                dengan tujuan memasukkan bola ke gawang lawan.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600">
+                <h3>Bola Basket</h3>
+                <p>Olahraga yang dimainkan dua tim dengan cara
+                memasukkan bola ke dalam ring lawan.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=600">
+                <h3>Bulu Tangkis</h3>
+                <p>Olahraga menggunakan raket dan kok yang
+                dimainkan secara tunggal maupun ganda.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container" id="manfaat">
+        <h2>Manfaat Olahraga</h2>
+
+        <div class="manfaat">
+            <p>Olahraga memiliki banyak manfaat bagi tubuh,
+            di antaranya:</p>
+
+            <ul>
+                <li>Menjaga kesehatan tubuh.</li>
+                <li>Meningkatkan kekuatan otot.</li>
+                <li>Menjaga kesehatan jantung.</li>
+                <li>Meningkatkan daya tahan tubuh.</li>
+                <li>Membantu mengurangi stres.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gilang Olahraga SPORT | Website Dunia Olahraga SPORT Hubungi kami NO HP=083182890543</p>
+        <p>Sehat Dimulai dari Diri Sendiri!</p>
+    </footer>
+
+</body>
+</html>
